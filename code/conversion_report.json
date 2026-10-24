@@ -1,0 +1,26 @@
+{
+  "slug": "figshare_4310282",
+  "n_runs": 1,
+  "hours": 0.1922222222222222,
+  "n_subjects": 1,
+  "roundtrip_all_ok": true,
+  "runs": [
+    {
+      "sub": "02",
+      "ses": null,
+      "task": "naming",
+      "run": null,
+      "file": "sub-02/ieeg/sub-02_task-naming_ieeg.vhdr",
+      "n_channels": 1,
+      "n_samples": 692000,
+      "sfreq": 1000.0,
+      "duration_s": 692.0,
+      "types": {
+        "ECOG": 1
+      },
+      "roundtrip_max_rel_err": 4.080278711715561e-08,
+      "roundtrip_ok": true,
+      "std_uv_median": 56.23461785842514
+    }
+  ]
+}

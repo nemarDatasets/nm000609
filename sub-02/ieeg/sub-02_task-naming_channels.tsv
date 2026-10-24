@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+ECOG_rM1	ECOG	µV	0.5	n/a	1000.0	common average of the implanted subdural grid (Gerber et al. 2016, Methods)	n/a	good	n/a	right primary motor cortex contact showing beta rhythm (Gerber et al. 2016)

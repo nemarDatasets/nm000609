@@ -1,0 +1,218 @@
+{
+ "url": "https://api.figshare.com/v2/articles/4310282",
+ "status": 200,
+ "json": {
+  "files": [
+   {
+    "id": 7033661,
+    "name": "S1 Data.zip",
+    "size": 13579352,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/7033661",
+    "supplied_md5": "2cf35fadfb49936e4a9b8eb716d12d04",
+    "computed_md5": "2cf35fadfb49936e4a9b8eb716d12d04",
+    "mimetype": "application/zip"
+   }
+  ],
+  "folder_structure": {},
+  "authors": [
+   {
+    "id": 3394508,
+    "full_name": "Edden M. Gerber",
+    "first_name": "Edden M.",
+    "last_name": "Gerber",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   },
+   {
+    "id": 3394502,
+    "full_name": "Boaz Sadeh",
+    "first_name": "Boaz",
+    "last_name": "Sadeh",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   },
+   {
+    "id": 42492,
+    "full_name": "Andrew Ward",
+    "first_name": "Andrew",
+    "last_name": "Ward",
+    "is_active": false,
+    "url_name": "Andrew_Ward",
+    "orcid_id": ""
+   },
+   {
+    "id": 86917,
+    "full_name": "Robert T. Knight",
+    "first_name": "Robert",
+    "last_name": "T. Knight",
+    "is_active": false,
+    "url_name": "Robert_T_Knight",
+    "orcid_id": ""
+   },
+   {
+    "id": 3394505,
+    "full_name": "Leon Y. Deouell",
+    "first_name": "Leon Y.",
+    "last_name": "Deouell",
+    "is_active": false,
+    "url_name": "_",
+    "orcid_id": ""
+   }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://plos.figshare.com/articles/dataset/Non-Sinusoidal_Activity_Can_Produce_Cross-Frequency_Coupling_in_Cortical_Signals_in_the_Absence_of_Functional_Interaction_between_Neural_Sources/4310282",
+  "download_disabled": false,
+  "description": "<p>A compressed archive file containing the two recorded ECoG signals analyzed here, as well as the recorded scalp EEG signal and simulated pink noise signal used as background noise signals in the simulation analyses.</p> <p>(ZIP)</p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 13579352,
+  "created_date": "2016-12-01T18:36:32Z",
+  "modified_date": "2023-06-01T12:14:18Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+   "value": 1,
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+   "Cortical Signals",
+   "Functional Interaction",
+   "scalp EEG recordings",
+   "Neural Sources",
+   "source",
+   "intracranial recordings",
+   "term waveform-dependent CFC",
+   "component",
+   "Non-Sinusoidal Activity",
+   "data",
+   "potential",
+   "interaction",
+   "scenario"
+  ],
+  "keywords": [
+   "Cortical Signals",
+   "Functional Interaction",
+   "scalp EEG recordings",
+   "Neural Sources",
+   "source",
+   "intracranial recordings",
+   "term waveform-dependent CFC",
+   "component",
+   "Non-Sinusoidal Activity",
+   "data",
+   "potential",
+   "interaction",
+   "scenario"
+  ],
+  "categories": [
+   {
+    "id": 15,
+    "title": "Neuroscience",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 16,
+    "title": "Physiology",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 21,
+    "title": "Biotechnology",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 24,
+    "title": "Evolutionary Biology",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 39,
+    "title": "Ecology",
+    "parent_id": 33,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 61,
+    "title": "Developmental Biology",
+    "parent_id": 48,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   },
+   {
+    "id": 122,
+    "title": "Mental Health",
+    "parent_id": 18,
+    "path": "",
+    "source_id": "",
+    "taxonomy_id": 10
+   }
+  ],
+  "references": [
+   "https://doi.org/10.1371/journal.pone.0167351"
+  ],
+  "has_linked_file": false,
+  "citation": "Gerber, Edden M.; Sadeh, Boaz; Ward, Andrew; T. Knight, Robert; Deouell, Leon Y. (2016). Data files.. PLOS ONE. Dataset. https://doi.org/10.1371/journal.pone.0167351.s001",
+  "related_materials": [
+   {
+    "id": 18902927,
+    "identifier": "10.1371/journal.pone.0167351",
+    "title": "Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction between Neural Sources",
+    "relation": "IsSupplementTo",
+    "identifier_type": "DOI",
+    "is_linkout": true,
+    "link": "https://doi.org/10.1371/journal.pone.0167351"
+   }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 4310282,
+  "title": "Data files.",
+  "doi": "10.1371/journal.pone.0167351.s001",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/4310282",
+  "published_date": "2016-12-01T18:36:25Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 107,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/4310282",
+  "url_public_api": "https://api.figshare.com/v2/articles/4310282",
+  "url_private_html": "https://figshare.com/account/articles/4310282",
+  "url_public_html": "https://plos.figshare.com/articles/dataset/Non-Sinusoidal_Activity_Can_Produce_Cross-Frequency_Coupling_in_Cortical_Signals_in_the_Absence_of_Functional_Interaction_between_Neural_Sources/4310282",
+  "timeline": {
+   "posted": "2016-12-01T18:36:25",
+   "firstOnline": "2016-12-01"
+  },
+  "resource_title": "Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction between Neural Sources",
+  "resource_doi": "10.1371/journal.pone.0167351"
+ },
+ "text": null
+}

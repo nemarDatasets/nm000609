@@ -1,0 +1,26 @@
+# Gerber et al. 2016 PLOS ONE S1 Data: two single-contact ECoG recordings
+
+Source: figshare 4310282 (S1 Data.zip, CC BY 4.0), supporting information of Gerber EM, Sadeh B, Ward A, Knight RT, Deouell LY.
+Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction
+between Neural Sources. PLoS ONE 2016;11(12):e0167351.
+
+Only patient 2 is converted (sub-02). Patient 1 is a single re-referenced contact (E007) of the ST18 recording that is
+already held as nm000491 (Regev et al. 2018, OSF x3e9r): its 1,479,000 samples are the three ST18 runs concatenated.
+
+Two epilepsy patients with subdural electrodes at Stanford: patient 1, right primary somatosensory contact with mu rhythm,
+image-category viewing task with button press to targets (1,479,000 samples = 1479 s); patient 2, right primary motor contact
+with beta rhythm, picture naming (692,000 samples = 692 s). Per the paper both were recorded with TDT at 3051.76 Hz,
+re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz; the contacts showed no
+epileptic activity. Units are not stated (amplitudes consistent with microvolts, written as µV).
+
+Not converted: Data__EEG_electrode_Oz.mat (60 s scalp EEG of a healthy subject, BioSemi) and Data__simulated_pink_noise.mat
+(simulation), both kept in the source archive only.
+
+## Private NEMAR copy
+Private NEMAR copy of figshare record 4310282 (PLOS ONE S1 Data of Gerber et al. 2016; patient 2 only): https://doi.org/10.6084/m9.figshare.4310282.v1. Do not publish.
+Licence: CC BY 4.0 (as stated on the figshare record).
+Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://doi.org/10.6084/m9.figshare.4310282.v1).

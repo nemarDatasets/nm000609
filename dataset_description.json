@@ -1,0 +1,38 @@
+{
+  "Name": "Gerber2016-CFC-ECoG: two single-contact human ECoG recordings (mu rhythm in S1, beta rhythm in M1) from PLOS ONE S1 Data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Edden M. Gerber",
+    "Boaz Sadeh",
+    "Andrew Ward",
+    "Robert T. Knight",
+    "Leon Y. Deouell"
+  ],
+  "HowToAcknowledge": "Cite Gerber EM, Sadeh B, Ward A, Knight RT, Deouell LY (2016) Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction between Neural Sources. PLoS ONE 11(12): e0167351, and its S1 Data (figshare 4310282).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0167351"
+  ],
+  "EthicsApprovals": [
+    "UC Berkeley Committee on Human Research and Stanford Institutional Review Board; written informed consent (Gerber et al. 2016)."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.1371/journal.pone.0167351.s001",
+      "URL": "https://doi.org/10.6084/m9.figshare.4310282.v1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "harness/insp104/convert104.py",
+      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a private NEMAR copy by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+    }
+  ],
+  "Keywords": [
+    "electrocorticography",
+    "cross-frequency coupling",
+    "mu rhythm",
+    "beta rhythm"
+  ]
+}
