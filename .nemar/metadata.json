@@ -32,7 +32,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Gerber2016-CFC-ECoG: two single-contact human ECoG recordings (mu rhythm in S1, beta rhythm in M1) from PLOS ONE S1 Data",
+  "title": "Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",

@@ -1,5 +1,5 @@
 {
-  "Name": "Gerber2016-CFC-ECoG: two single-contact human ECoG recordings (mu rhythm in S1, beta rhythm in M1) from PLOS ONE S1 Data",
+  "Name": "Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -34,5 +34,6 @@
     "cross-frequency coupling",
     "mu rhythm",
     "beta rhythm"
-  ]
+  ],
+  "Version": "1.0.1"
 }
