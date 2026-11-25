@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms",
+  "description": "Single-contact human electrocorticography (ECoG) recordings from an epilepsy patient with subdural electrodes at Stanford, showing sensorimotor beta rhythm activity over right primary motor cortex during a picture naming task (692 s). The data were recorded with TDT, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. They derive from the supporting information of a study on how non-sinusoidal activity can produce cross-frequency coupling in cortical signals.",
+  "methods_description": "Subdural ECoG recorded with a TDT system at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. The selected contact over right primary motor cortex showed beta rhythm and no epileptic activity. The task was picture naming.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Edden M. Gerber": {
       "orcid": "0000-0001-6704-0013"
@@ -10,6 +15,26 @@
     "Robert T. Knight": {},
     "Leon Y. Deouell": {}
   },
+  "keywords": [
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "cross-frequency coupling"
+    },
+    {
+      "term": "mu rhythm"
+    },
+    {
+      "term": "beta rhythm"
+    },
+    {
+      "term": "sensorimotor cortex"
+    },
+    {
+      "term": "ECoG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1371/journal.pone.0167351.s001",
@@ -30,53 +55,30 @@
       "identifier": "https://nemar.org/dataset/nm000609",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.4310282.v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "2.64 MB (3 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains two single-contact human electrocorticography (ECoG) recordings from epilepsy patients with subdural electrodes, supplied as S1 Data of Gerber et al. (2016). One contact over primary somatosensory cortex shows a mu rhythm and one over primary motor cortex shows a beta rhythm. The recordings were used to show that non-sinusoidal activity can produce cross-frequency coupling in cortical signals without functional interaction between neural sources. This BIDS copy converts only the patient 2 recording (beta rhythm in M1, picture naming task).",
-  "methods_description": "Patients were implanted with subdural electrodes at Stanford. Signals were recorded with a TDT system at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. The patient 2 contact lay over right primary motor cortex and was recorded during picture naming for 692 s. The contacts showed no epileptic activity.",
-  "keywords": [
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "cross-frequency coupling"
-    },
-    {
-      "term": "mu rhythm"
-    },
-    {
-      "term": "beta rhythm"
-    },
-    {
-      "term": "non-sinusoidal oscillations"
-    },
-    {
-      "term": "motor cortex"
-    }
-  ],
-  "source_hash": "a620b063165dcf4b77441a99fc437c3049b9eaea470ce7c5cfd19811147f5be0"
+  "source_hash": "793caf97e45d93c7995553f06dc264cc0a6cb37d6a99605a893b99cb314d0954"
 }
