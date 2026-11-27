@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms",
-  "description": "Single-contact human electrocorticography (ECoG) recordings from an epilepsy patient with subdural electrodes at Stanford, showing sensorimotor beta rhythm activity over right primary motor cortex during a picture naming task (692 s). The data were recorded with TDT, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. They derive from the supporting information of a study on how non-sinusoidal activity can produce cross-frequency coupling in cortical signals.",
-  "methods_description": "Subdural ECoG recorded with a TDT system at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. The selected contact over right primary motor cortex showed beta rhythm and no epileptic activity. The task was picture naming.",
+  "description": "Single-contact electrocorticography (ECoG) recording from an epilepsy patient with subdural electrodes at Stanford, showing sensorimotor beta rhythm activity from a right primary motor contact during a picture naming task. The data are a BIDS conversion of the supporting S1 Data from a study of non-sinusoidal neural activity and cross-frequency coupling in cortical signals. Signals were recorded at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz.",
+  "methods_description": "Subdural ECoG was recorded with a TDT system at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. The patient performed a picture naming task (692 s) from a right primary motor contact. The contact showed no epileptic activity.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +20,9 @@
       "term": "electrocorticography"
     },
     {
+      "term": "ECoG"
+    },
+    {
       "term": "cross-frequency coupling"
     },
     {
@@ -30,9 +33,6 @@
     },
     {
       "term": "sensorimotor cortex"
-    },
-    {
-      "term": "ECoG"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "793caf97e45d93c7995553f06dc264cc0a6cb37d6a99605a893b99cb314d0954"
+  "source_hash": "c2c134ca907d95f6f28083ed875556614de77e526d010f7dbe04a6f97396e32d"
 }
