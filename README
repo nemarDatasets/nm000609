@@ -16,6 +16,11 @@ epileptic activity. Units are not stated (amplitudes consistent with microvolts,
 Not converted: Data__EEG_electrode_Oz.mat (60 s scalp EEG of a healthy subject, BioSemi) and Data__simulated_pink_noise.mat
 (simulation), both kept in the source archive only.
 
+
+## Citation and contact
+
+Edden M. Gerber, Boaz Sadeh, Andrew Ward, Robert T. Knight, Leon Y. Deouell. "Gerber et al. 2016 PLOS ONE S1 Data: two single-contact ECoG recordings". https://plos.figshare.com/articles/dataset/Non-Sinusoidal_Activity_Can_Produce_Cross-Frequency_Coupling_in_Cortical_Signals_in_the_Absence_of_Functional_Interaction_between_Neural_Sources/4310282. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and provenance
 NEMAR BIDS release of figshare record 4310282 (PLOS ONE S1 Data of Gerber et al. 2016; patient 2 only): https://doi.org/10.6084/m9.figshare.4310282.v1.
 Licence: CC BY 4.0 (as stated on the figshare record).
@@ -23,3 +28,12 @@ Dates in `code/` and `sourcedata/` text (archive record publication/modification
 
 ## Who may use the data
 (https://doi.org/10.6084/m9.figshare.4310282.v1).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: UC Berkeley Committee on Human Research and Stanford Institutional Review Board; written informed consent (Gerber et al. 2016)..
+
+## At a glance
+
+- 1 participant(s); task(s): naming (conversion is signal-identical; details in Conversion below).
