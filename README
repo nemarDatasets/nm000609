@@ -1,39 +1,34 @@
-# Gerber et al. 2016 PLOS ONE S1 Data: two single-contact ECoG recordings
+# Gerber et al. 2016 PLOS ONE S1 Data: single-contact ECoG picture-naming recording (patient 2)
 
-Source: figshare 4310282 (S1 Data.zip, CC BY 4.0), supporting information of Gerber EM, Sadeh B, Ward A, Knight RT, Deouell LY.
-Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction
-between Neural Sources. PLoS ONE 2016;11(12):e0167351.
+This BIDS release contains a single-contact ECoG picture-naming recording from patient 2 (`sub-02`, right primary motor contact with beta rhythm, 692,000 samples = 692 s, `task-naming`), converted from the two-recording PLOS ONE S1 Data supplement (`https://doi.org/10.1371/journal.pone.0167351.s001`, Figshare `4310282` v1, `S1 Data.zip`, CC BY 4.0) of Gerber EM, Sadeh B, Ward A, Knight RT, Deouell LY. Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction between Neural Sources. PLoS ONE 2016;11(12):e0167351.
 
-Only patient 2 is converted (sub-02). Patient 1 is a single re-referenced contact (E007) of the ST18 recording that is
-already held as nm000491 (Regev et al. 2018, OSF x3e9r): its 1,479,000 samples are the three ST18 runs concatenated.
+Only patient 2 is converted in this deposit (`sub-02`). The upstream S1 Data supplement includes two epilepsy patients with subdural electrodes at Stanford: patient 1 (right primary somatosensory contact with mu rhythm, image-category viewing task with button press to targets, 1,479,000 samples = 1479 s) and patient 2 (right primary motor contact with beta rhythm, picture naming, 692,000 samples = 692 s). Patient 1 is excluded here because it is a single re-referenced contact (E007) of the ST18 recording already released separately (Regev et al. 2018, OSF `x3e9r`), where its 1,479,000 samples are the three ST18 runs concatenated.
 
-Two epilepsy patients with subdural electrodes at Stanford: patient 1, right primary somatosensory contact with mu rhythm,
-image-category viewing task with button press to targets (1,479,000 samples = 1479 s); patient 2, right primary motor contact
-with beta rhythm, picture naming (692,000 samples = 692 s). Per the paper both were recorded with TDT at 3051.76 Hz,
-re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz; the contacts showed no
-epileptic activity. Units are not stated (amplitudes consistent with microvolts, written as µV).
+Per Gerber et al. (2016), the signal was recorded with Tucker-Davis Technologies (TDT) at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz, and high-pass filtered at 0.5 Hz; the contact showed no epileptic activity. Units are not stated in the source file (amplitudes are consistent with microvolts, written as µV).
 
-Not converted: Data__EEG_electrode_Oz.mat (60 s scalp EEG of a healthy subject, BioSemi) and Data__simulated_pink_noise.mat
-(simulation), both kept in the source archive only.
+Not converted: patient 1 (`Data__ECoG_electrode_1.mat`), `Data__EEG_electrode_Oz.mat` (60 s scalp EEG of a healthy subject, BioSemi), and `Data__simulated_pink_noise.mat` (simulation), all kept in the source archive only.
 
 
 ## Citation and contact
 
-Edden M. Gerber, Boaz Sadeh, Andrew Ward, Robert T. Knight, Leon Y. Deouell. "Gerber et al. 2016 PLOS ONE S1 Data: two single-contact ECoG recordings". https://plos.figshare.com/articles/dataset/Non-Sinusoidal_Activity_Can_Produce_Cross-Frequency_Coupling_in_Cortical_Signals_in_the_Absence_of_Functional_Interaction_between_Neural_Sources/4310282. This deposit is a signal-identical BIDS conversion of that release.
+Edden M. Gerber, Boaz Sadeh, Andrew Ward, Robert T. Knight, Leon Y. Deouell. "Non-Sinusoidal Activity Can Produce Cross-Frequency Coupling in Cortical Signals in the Absence of Functional Interaction between Neural Sources" (PLoS ONE 2016;11(12):e0167351), S1 Data (`https://doi.org/10.1371/journal.pone.0167351.s001`, Figshare `4310282` v1). This deposit is a signal-identical BIDS conversion of the patient 2 picture-naming ECoG recording from that supplement.
 
 ## Source and provenance
-NEMAR BIDS release of figshare record 4310282 (PLOS ONE S1 Data of Gerber et al. 2016; patient 2 only): https://doi.org/10.6084/m9.figshare.4310282.v1.
-Licence: CC BY 4.0 (as stated on the figshare record).
-Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 
-## Who may use the data
-(https://doi.org/10.6084/m9.figshare.4310282.v1).
+- Source supplement: PLOS ONE S1 Data of Gerber et al. (2016), DOI `10.1371/journal.pone.0167351.s001` (Figshare record `4310282` v1: https://plos.figshare.com/articles/dataset/Non-Sinusoidal_Activity_Can_Produce_Cross-Frequency_Coupling_in_Cortical_Signals_in_the_Absence_of_Functional_Interaction_between_Neural_Sources/4310282).
+- Scope: patient 2 (`sub-02`) picture-naming ECoG recording only.
+- Licence: CC BY 4.0 (explicitly listed on `10.1371/journal.pone.0167351.s001` / Figshare `4310282` v1).
+- Dates in `code/` and `sourcedata/` text (archive record publication/modification stamps, converter run stamp; not recording dates) have the day set to 01, like every other date in this dataset.
 
-## Licence and ethics status (2026-12-02)
+## Conversion
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: UC Berkeley Committee on Human Research and Stanford Institutional Review Board; written informed consent (Gerber et al. 2016)..
+Packaged as BIDS iEEG (`DatasetType`: `raw`) in BrainVision format (`sub-02_task-naming_ieeg.{vhdr,vmrk,eeg}`) with BIDS sidecars without altering the underlying signal values (1 ECoG channel, 1000.0 Hz, 692.0 s).
+
+## Licence and ethics status (2026-12-16)
+
+- Licence recorded for this deposit: CC-BY-4.0 (explicitly listed as CC BY 4.0 on the source record `https://doi.org/10.1371/journal.pone.0167351.s001`, Figshare `4310282` v1).
+- Ethics approvals recorded in dataset_description.json: UC Berkeley Committee on Human Research and Stanford Institutional Review Board; written informed consent (Gerber et al. 2016).
 
 ## At a glance
 
-- 1 participant(s); task(s): naming (conversion is signal-identical; details in Conversion below).
+- 1 participant(s) (`sub-02`); 1 ECoG recording; task(s): naming; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).

@@ -1,5 +1,5 @@
 {
-  "Name": "Gerber et al. 2016 PLOS ONE S1 Data: two single-contact ECoG recordings",
+  "Name": "Gerber et al. 2016 PLOS ONE S1 Data: single-contact ECoG picture-naming recording (patient 2)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -35,5 +35,5 @@
     "mu rhythm",
     "beta rhythm"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
