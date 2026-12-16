@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Gerber et al. 2016 PLOS ONE S1 Data: two single-contact ECoG recordings",
-  "description": "A BIDS conversion of the S1 Data supporting Gerber et al. (2016, PLOS ONE), containing a single-contact electrocorticography (ECoG) recording from an epilepsy patient with subdural electrodes at Stanford. The contact lies over right primary motor cortex and shows beta rhythm activity during a picture naming task (692 s, resampled to 1000 Hz). The data support analyses showing that non-sinusoidal neural activity can produce cross-frequency coupling without functional interaction between sources.",
-  "methods_description": "Recordings were made with a TDT system at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz and high-pass filtered at 0.5 Hz. The contact showed no epileptic activity. The patient performed a picture naming task.",
+  "title": "Gerber et al. 2016 PLOS ONE S1 Data: single-contact ECoG picture-naming recording (patient 2)",
+  "description": "A single-contact electrocorticography (ECoG) recording from an epilepsy patient with subdural electrodes at Stanford, acquired during a picture-naming task. The signal comes from a right primary motor contact showing beta rhythm and lasts 692 s at 1000 Hz. It is a BIDS iEEG conversion of the PLOS ONE S1 Data supplement from a study on non-sinusoidal activity and cross-frequency coupling in cortical signals.",
+  "methods_description": "Signals were recorded with Tucker-Davis Technologies hardware at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz, and high-pass filtered at 0.5 Hz. The contact showed no epileptic activity. The data were converted to BrainVision format without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +20,9 @@
       "term": "electrocorticography"
     },
     {
+      "term": "ECoG"
+    },
+    {
       "term": "cross-frequency coupling"
     },
     {
@@ -29,12 +32,7 @@
       "term": "mu rhythm"
     },
     {
-      "term": "ECoG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "picture naming"
     }
   ],
   "related_identifiers": [
@@ -57,11 +55,6 @@
       "identifier": "https://nemar.org/dataset/nm000609",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.6084/m9.figshare.4310282.v1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "36c06a8ef2490adf42b0ec42026859c29a27ca53a3051e92f8117f956dd2111d"
+  "source_hash": "4f80901ed32492b6af3c2bbc2456b835d18c51378d847c48d4566d31de67f5bf"
 }
