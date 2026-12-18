@@ -1,4 +1,4 @@
-1.0.3 2026-12-16
+1.0.3 2026-12-18
   - Update dataset Name and README heading/body to describe the single picture-naming ECoG recording scope (patient 2, sub-02), while retaining the two-recording PLOS ONE S1 Data source citation.
   - Remove contradictory unconfirmed-licence boilerplate from README and cite DOI 10.1371/journal.pone.0167351.s001 (Figshare 4310282 v1, CC-BY-4.0).
   - Add Conversion section to README.
@@ -14,3 +14,4 @@
 
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
+  - Updated Name/README to reflect single picture-naming ECoG recording and confirmed CC BY 4.0 license.
