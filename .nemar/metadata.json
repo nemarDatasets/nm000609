@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gerber et al. 2016 PLOS ONE S1 Data: single-contact ECoG picture-naming recording (patient 2)",
-  "description": "A single-contact electrocorticography (ECoG) recording from an epilepsy patient with subdural electrodes at Stanford, acquired during a picture-naming task. The signal comes from a right primary motor contact showing beta rhythm and lasts 692 s at 1000 Hz. It is a BIDS iEEG conversion of the PLOS ONE S1 Data supplement from a study on non-sinusoidal activity and cross-frequency coupling in cortical signals.",
-  "methods_description": "Signals were recorded with Tucker-Davis Technologies hardware at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz, and high-pass filtered at 0.5 Hz. The contact showed no epileptic activity. The data were converted to BrainVision format without altering signal values.",
+  "description": "A single-contact electrocorticography (ECoG) recording from an epilepsy patient with subdural electrodes performing a picture-naming task. The contact overlies right primary motor cortex and shows a beta rhythm. The recording is 692 s at 1000 Hz and comes from the S1 Data supplement of Gerber et al. (2016), a study of how non-sinusoidal activity can produce cross-frequency coupling in cortical signals. It is repackaged here in BIDS iEEG format without altering the signal values.",
+  "methods_description": "Signals were recorded with Tucker-Davis Technologies (TDT) at 3051.76 Hz, re-referenced to the common average, resampled to 1000 Hz, and high-pass filtered at 0.5 Hz. The contact showed no epileptic activity. The data were converted to BrainVision format with BIDS sidecars.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
       "term": "electrocorticography"
     },
     {
-      "term": "ECoG"
+      "term": "iEEG"
     },
     {
       "term": "cross-frequency coupling"
@@ -29,7 +29,7 @@
       "term": "beta rhythm"
     },
     {
-      "term": "mu rhythm"
+      "term": "motor cortex"
     },
     {
       "term": "picture naming"
