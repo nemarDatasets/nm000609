@@ -1,3 +1,6 @@
+1.0.4 2026-12-19
+  - Updated code/README.md to remove stale wording and align with dataset_description.json.
+
 1.0.3 2026-12-18
   - Update dataset Name and README heading/body to describe the single picture-naming ECoG recording scope (patient 2, sub-02), while retaining the two-recording PLOS ONE S1 Data source citation.
   - Remove contradictory unconfirmed-licence boilerplate from README and cite DOI 10.1371/journal.pone.0167351.s001 (Figshare 4310282 v1, CC-BY-4.0).
