@@ -32,3 +32,7 @@ Packaged as BIDS iEEG (`DatasetType`: `raw`) in BrainVision format (`sub-02_task
 ## At a glance
 
 - 1 participant(s) (`sub-02`); 1 ECoG recording; task(s): naming; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+
+Events
+------
+No *_events.tsv tables are included because the upstream single-contact ECoG recording does not provide separate event timing or marker tables.
