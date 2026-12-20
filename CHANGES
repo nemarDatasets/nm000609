@@ -1,23 +1,29 @@
+1.0.6	2026-12-20
+	- Removed harness and worker tags from code/summary.json (source_draft, staged_by).
+	- Scrubbed day-level dates in sourcedata/figshare/record.json to year-month (firstOnline to year); README dates note updated to match.
+	- README: exact counts in At a glance (1 participant, 1 recording, 1 channel, 1000 Hz); removed date from licence heading; replaced "details in Conversion above" wording; added Directory layout section listing files present at this commit; removed the cross-dataset reference for patient 1 from the scope paragraph.
+	- Version set to 1.0.6 in dataset_description.json.
+
 1.0.5	2026-12-20
 	- Removed multi-dataset conversion harness scripts and cluster paths from code/; updated GeneratedBy and pinned SourceDatasets[0].Version.
 
-1.0.4 2026-12-19
-  - Updated code/README.md to remove stale wording and align with dataset_description.json.
+1.0.4	2026-12-19
+	- Updated code/README.md to remove stale wording and align with dataset_description.json.
 
-1.0.3 2026-12-18
-  - Update dataset Name and README heading/body to describe the single picture-naming ECoG recording scope (patient 2, sub-02), while retaining the two-recording PLOS ONE S1 Data source citation.
-  - Remove contradictory unconfirmed-licence boilerplate from README and cite DOI 10.1371/journal.pone.0167351.s001 (Figshare 4310282 v1, CC-BY-4.0).
-  - Add Conversion section to README.
+1.0.3	2026-12-18
+	- Update dataset Name and README heading/body to describe the single picture-naming ECoG recording scope (patient 2, sub-02), while retaining the two-recording PLOS ONE S1 Data source citation.
+	- Remove contradictory unconfirmed-licence boilerplate from README and cite DOI 10.1371/journal.pone.0167351.s001 (Figshare 4310282 v1, CC-BY-4.0).
+	- Add Conversion section to README.
 
-1.0.2 2026-12-02
-  - Enrichment: Name 'Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms' -> author title.
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+1.0.2	2026-12-02
+	- Enrichment: Name 'Single-contact human electrocorticography recordings of sensorimotor mu and beta rhythms' -> author title.
+	- Enrichment: deprivate GeneratedBy.
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
-  - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
-  - Updated Name/README to reflect single picture-naming ECoG recording and confirmed CC BY 4.0 license.
+1.0.1	2026-11-25
+	- Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
+	- Updated Name/README to reflect single picture-naming ECoG recording and confirmed CC BY 4.0 license.

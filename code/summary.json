@@ -5,7 +5,5 @@
   "n_runs": 1,
   "recording_types": [
     "continuous"
-  ],
-  "source_draft": "INSPECT-104 draft figshare_4310282",
-  "staged_by": "harness/dep1024d_stage.py"
+  ]
 }
