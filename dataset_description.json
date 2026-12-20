@@ -20,13 +20,14 @@
   "SourceDatasets": [
     {
       "URL": "https://plos.figshare.com/articles/dataset/Non-Sinusoidal_Activity_Can_Produce_Cross-Frequency_Coupling_in_Cortical_Signals_in_the_Absence_of_Functional_Interaction_between_Neural_Sources/4310282",
-      "DOI": "10.1371/journal.pone.0167351.s001"
+      "DOI": "10.1371/journal.pone.0167351.s001",
+      "Version": "1.0"
     }
   ],
   "GeneratedBy": [
     {
-      "Name": "harness/insp104/convert104.py",
-      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a NEMAR deposit by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+      "Name": "NEMAR BIDS Conversion",
+      "Description": "Converted Gerber et al. (2016) PLOS ONE S1 Data single-contact ECoG recording (patient 2) to BIDS BrainVision float32 format."
     }
   ],
   "Keywords": [
@@ -35,5 +36,5 @@
     "mu rhythm",
     "beta rhythm"
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }

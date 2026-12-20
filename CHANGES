@@ -1,3 +1,6 @@
+1.0.5	2026-12-20
+	- Removed multi-dataset conversion harness scripts and cluster paths from code/; updated GeneratedBy and pinned SourceDatasets[0].Version.
+
 1.0.4 2026-12-19
   - Updated code/README.md to remove stale wording and align with dataset_description.json.
 
